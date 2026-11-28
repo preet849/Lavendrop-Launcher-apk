@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">Lavendrop</string>
+    <string name="launcher_subtitle">Lavender Liquid Glass Launcher</string>
+
+    <!-- Navigation & Home -->
+    <string name="cd_open_app_drawer">Open app drawer</string>
+    <string name="cd_open_setup">Open Lavendrop setup and guide</string>
+    <string name="cd_add_home_page">Add home screen page</string>
+    <string name="cd_remove_home_page">Remove empty home page</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_close_drawer">Close app drawer</string>
+    <string name="cd_close_sheet">Close</string>
+    <string name="cd_app_icon_format">%1$s app icon</string>
+    <string name="cd_empty_slot_format">Place app at row %1$d column %2$d</string>
+    <string name="cd_page_indicator_format">Home page %1$d of %2$d</string>
+
+    <!-- App Drawer -->
+    <string name="drawer_search_placeholder">Search apps…</string>
+    <string name="drawer_all_apps_count">%1$d apps</string>
+    <string name="drawer_empty_search">No apps match \"%1$s\"</string>
+    <string name="drawer_empty_installed">Loading your apps…</string>
+    <string name="drawer_swipe_hint">Swipe up for apps</string>
+
+    <!-- Long-Press Context Actions & Move Mode -->
+    <string name="action_move">Move</string>
+    <string name="action_remove_from_home">Remove from Home</string>
+    <string name="action_add_to_home">Add to Home</string>
+    <string name="action_add_to_dock">Pin to Dock</string>
+    <string name="action_app_info">App Info</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="move_mode_banner_format">Moving %1$s — tap any slot to place or swap</string>
+    <string name="move_to_next_page">Next Page</string>
+    <string name="move_to_prev_page">Prev Page</string>
+    <string name="toast_added_to_home">Added %1$s to Home</string>
+    <string name="toast_added_to_dock">Pinned %1$s to Dock</string>
+    <string name="toast_home_full">Page is full — added a new page for %1$s</string>
+    <string name="toast_dock_full">Dock is full (4 icons max). Remove or move one first.</string>
+    <string name="toast_launch_failed">Could not open %1$s</string>
+
+    <!-- Grid & Layout Quick Controls -->
+    <string name="layout_grid_title">Home Grid Size</string>
+    <string name="layout_grid_columns">Columns: %1$d</string>
+    <string name="layout_grid_rows">Rows: %1$d</string>
+    <string name="layout_pages_title">Home Pages: %1$d</string>
+    <string name="layout_reset_button">Reset Default Layout</string>
+
+    <!-- Welcome & Setup Guide -->
+    <string name="welcome_title">Welcome to Lavendrop</string>
+    <string name="welcome_body">A fast, privacy-first home launcher crafted around a lavender droplet aesthetic. Stage 1 gives you a clean, lag-free foundation.</string>
+    <string name="welcome_status_default">Active Default Home App</string>
+    <string name="welcome_status_not_default">Not Yet Default Home App</string>
+    <string name="welcome_set_default_cta">Set as Default Home App</string>
+    <string name="welcome_open_home_settings">Open System Home Settings</string>
+    <string name="welcome_continue_cta">Explore Home Screen</string>
+    <string name="welcome_privacy_title">Zero Permissions in Stage 1</string>
+    <string name="welcome_privacy_body">No tracking, no analytics, no internet access, and no restricted app-list permissions. Lavendrop discovers launchable apps locally using Android\'s standard launcher filter.</string>
+
+    <!-- Display & Vivo Funtouch OS Helper -->
+    <string name="display_info_title">Your Screen Refresh Rate</string>
+    <string name="display_info_current">Current: %1$d Hz</string>
+    <string name="display_info_supported">Supported: %1$s</string>
+    <string name="vivo_guide_title">Vivo Funtouch OS Tips</string>
+    <string name="vivo_guide_body">1. Default Home: Settings → Apps → Default apps → Home app → Lavendrop.\n2. Keep Smooth: Settings → Battery → Background power consumption management → Lavendrop → Don\'t restrict.\n3. Gestures: On some Funtouch OS builds, 3-button navigation is smoother with third-party launchers if swipe-home feels delayed.</string>
+    <string name="vivo_open_battery_settings">Open App Battery Info</string>
+
+    <!-- Crash Safe Recovery -->
+    <string name="safe_mode_title">Lavendrop Safe Recovery</string>
+    <string name="safe_mode_body">Lavendrop detected a recent unexpected close and started in safe recovery mode so your phone stays usable.</string>
+    <string name="safe_mode_reset_layout">Reset Home Layout</string>
+    <string name="safe_mode_dismiss">Continue Normally</string>
+</resources>

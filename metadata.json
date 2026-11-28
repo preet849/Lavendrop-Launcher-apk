@@ -1,0 +1,6 @@
+{
+  "name": "Lavendrop",
+  "description": "A lightweight, privacy-first Android home launcher with a lavender liquid-glass identity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
