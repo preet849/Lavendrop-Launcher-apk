@@ -12,12 +12,6 @@ jobs:
       - name: Prepare
         id: prep
         run: |
-          unzip -q -o '*.zip' -d src
-          S=$(find src -name 'settings.gradle*' | head -n 1)
-          test -n "$S"
-          D=$(dirname "$S")
-          echo "DIR=$D" >> "$GITHUB_ENV"
-          cd "$D"
           rm -f local.properties
           if [ -f .env.example ] && [ ! -f .env ]; then
             cp .env.example .env
@@ -26,7 +20,23 @@ jobs:
             if [ -f debug.keystore.base64 ]; then
               base64 -d debug.keystore.base64 > debug.keystore
             else
-              keytool -genkeypair -keystore debug.keystore \
-                -storepass android -keypass android \
-                -alias androiddebugkey -keyalg RSA \
-                -validity 10000 -
+              keytool -genkeypair -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -validity 10000 -dname "CN=Debug"
+            fi
+          fi
+          V=$(grep -s distributionUrl gradle/wrapper/gradle-wrapper.properties | sed -E 's/.*gradle-([0-9.]+)-.*/\1/')
+          echo "gradle=${V:-current}" >> "$GITHUB_OUTPUT"
+      - uses: gradle/actions/setup-gradle@v5
+        with:
+          gradle-version: ${{ steps.prep.outputs.gradle }}
+      - name: Build
+        run: gradle assembleDebug --stacktrace
+      - name: Collect APK
+        run: |
+          F=$(find . -name '*.apk' -path '*outputs*' | head -n 1)
+          test -n "$F"
+          mkdir -p out
+          cp "$F" out/Lavendrop.apk
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Lavendrop-apk
+          path: out/Lavendrop.apk
